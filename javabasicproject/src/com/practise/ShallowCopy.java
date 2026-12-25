@@ -19,7 +19,7 @@ class Employee {
 		this.address = address;
 	}
 
-	public Employee(Employee e) {
+	Employee(Employee e){
 		this.id = e.id;
 		this.name = e.name;
 		this.address = e.address;
